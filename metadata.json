@@ -1,0 +1,6 @@
+{
+  "name": "Zanzibar Fishing Navigator",
+  "description": "Real-time fishing site determination and weather forecasting for the Zanzibar and Pemba archipelago, powered by GIS and remote sensing data.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["geolocation"]
+}
